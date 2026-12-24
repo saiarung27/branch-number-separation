@@ -4,6 +4,7 @@
 
 [![Verify proof](https://github.com/saiarung27/branch-number-separation/actions/workflows/verify.yml/badge.svg)](https://github.com/saiarung27/branch-number-separation/actions/workflows/verify.yml)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25305131-11625f)](https://doi.org/10.5281/zenodo.25305131)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-24-000010.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000010)
 
 Can the best differential branch number from four bits to fourteen differ from the best linear branch number in the reverse direction? **Yes. The two values are 9 and 8.** Both optimizations allow arbitrary maps, including nonlinear ones.
 
